@@ -1,0 +1,21 @@
+
+# Python
+venv/
+__pycache__/
+*.pyc
+
+# Environment variables and secrets
+.env
+
+# Logs
+logs/*.log
+
+# IDE
+.vscode/
+.idea/
+
+# Mac
+.DS_Store
+
+# Temporary files
+*.tmp
